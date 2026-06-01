@@ -1,0 +1,31 @@
+# Código-fonte das releases (gigabytes)
+releases/
+
+# Repositório clonado do Guava
+guava/
+
+# Ferramentas binárias
+tools/spotbugs/
+tools/RefactoringMiner/
+tools/*.jar
+tools/*.tgz
+tools/*.zip
+
+# XMLs brutos do SpotBugs (pesados)
+results/spotbugs/v*/
+results/spotbugs/v**/
+
+# CSVs individuais do CK por release (manter só o summary)
+results/ck/v*/
+
+# JSONs brutos do RefactoringMiner (pesados)
+results/refactoring/*.json
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Logs
+*.log
+analysis/logs/
